@@ -1,0 +1,74 @@
+   ▲ Next.js 15.5.19
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.56.1:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3.1s
+ ○ Compiling /analyst ...
+ ✓ Compiled / in 16.9s (764 modules)
+ GET /analyst 200 in 5161ms
+ ○ Compiling /api/agents ...
+ ✓ Compiled /api/agents in 1747ms (888 modules)
+ POST /api/agents 200 in 2935ms
+ GET /analyst 200 in 5777ms
+ POST /api/agents 500 in 5049ms
+ GET /analyst 200 in 251ms
+ ○ Compiling /idea ...
+ ✓ Compiled /idea in 1507ms (746 modules)
+ GET /idea 200 in 2153ms
+ GET /analyst 200 in 106ms
+ ✓ Compiled /api/agents in 458ms (564 modules)
+ POST /api/agents 500 in 5216ms
+ POST /api/agents 500 in 3898ms
+ POST /api/agents 500 in 4496ms
+ GET /analyst 200 in 767ms
+ POST /api/agents 500 in 4016ms
+ POST /api/agents 500 in 4315ms
+ POST /api/agents 500 in 5684ms
+ POST /api/agents 500 in 4014ms
+ POST /api/agents 500 in 4662ms
+ ✓ Compiled in 31.3s (883 modules)
+ GET /analyst 200 in 721ms
+ POST /api/agents 500 in 3991ms
+ ✓ Compiled in 1297ms (885 modules)
+ ✓ Compiled in 1ms (566 modules)
+ GET /analyst 200 in 1209ms
+ POST /api/agents 200 in 9342ms
+ ✓ Compiled in 862ms (885 modules)
+ GET /analyst 200 in 162ms
+ ✓ Compiled in 1294ms (885 modules)
+ GET /analyst 200 in 141ms
+ ○ Compiling /architect ...
+ ✓ Compiled /architect in 886ms (873 modules)
+ GET /architect 200 in 1103ms
+ POST /api/agents 200 in 3941ms
+ POST /api/agents 200 in 4482ms
+ ○ Compiling /builder ...
+ ✓ Compiled /builder in 794ms (875 modules)
+ GET /builder 200 in 1028ms
+ POST /api/agents 200 in 4643ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1387ms (889 modules)
+ GET /dashboard 200 in 1574ms
+ GET /dashboard 200 in 488ms
+ POST /api/agents 200 in 4304ms
+ GET /idea 200 in 116ms
+ GET /analyst 200 in 141ms
+ POST /api/agents 200 in 4683ms
+ GET /architect 200 in 81ms
+ POST /api/agents 200 in 7340ms
+ GET /builder 200 in 69ms
+ POST /api/agents 200 in 6338ms
+ GET /dashboard 200 in 63ms
+ GET /analyst 200 in 223ms
+ GET /architect 200 in 77ms
+ ○ Compiling / ...
+ ✓ Compiled / in 861ms (485 modules)
+ GET / 200 in 1323ms
+ GET /idea 200 in 124ms
+ GET /analyst 200 in 97ms
+ GET /architect 200 in 75ms
+ GET /builder 200 in 71ms
+ GET /dashboard 200 in 77ms
+ GET / 200 in 125ms
